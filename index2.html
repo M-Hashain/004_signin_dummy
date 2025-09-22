@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        #bigbox{
+            border: 5px solid rgb(83, 79, 79);
+            border-radius: 80px;
+            height: 500px;
+            width: 400px;
+            margin-top: 150px;
+            margin-left: 450px;
+            
+        }
+#box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 110px;
+    
+}
+#box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+#buttonbox{
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+}
+
+#names{
+    height: 30px;
+    width: 240px;
+    border: 3px solid gray;
+    background-color: rgb(99, 99, 99,0.295);
+    border-radius: 80px;
+    color: white;
+}
+
+#password{
+    height: 30px;
+    width: 240px;
+       border: 3px solid gray;
+    background-color: rgb(99, 99, 99,0.295);
+    border-radius: 80px;
+    color: white;
+}
+
+button{
+    height: 33px;
+    width: 80px;
+       border: 3px solid gray;
+    background-color: rgb(99, 99, 99,0.295);
+    border-radius: 80px;
+    color: white;
+}
+h1{
+    color: white;
+
+}
+#h1box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    </style>
+</head>
+<body>
+    <div id="h1box">
+    <h1><u>Sign-in</u></h1>
+    </div>
+
+
+    <div id="bigbox">
+    <div id="box1">
+    <input type="text" placeholder="Enter your name" id="names">
+    </div>
+
+    <div id="box2">
+    <input type ="password" placeholder="Enter your password" id="password">
+     </div>
+
+    <div id="buttonbox">
+    <button onclick="sign()">Create</button>
+    </div>
+    
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
